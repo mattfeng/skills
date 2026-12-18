@@ -1,0 +1,4 @@
+interface:
+  display_name: "macOS App Icons"
+  short_description: "Package macOS icons that render correctly in Finder"
+  default_prompt: "Use $macos-app-icons to package or fix this app's icon, including its small Finder representations."
